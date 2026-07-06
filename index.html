@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Deenbandhu Sharma — Physicist, Halide Perovskites &amp; Solar Materials</title>
+<meta name="description" content="Dr. Deenbandhu Sharma — Assistant Professor of Physics, Invertis University. Research on halide perovskite and kesterite absorber materials for photovoltaic and optoelectronic devices.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<header class="nav">
+  <a href="#top" class="nav__mark">DS</a>
+  <nav class="nav__links">
+    <a href="#about">About</a>
+    <a href="#research">Research</a>
+    <a href="#expertise">Expertise</a>
+    <a href="#experience">Experience</a>
+    <a href="#publications">Publications</a>
+    <a href="#conferences">Conferences</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero__inner">
+    <div class="hero__text">
+      <p class="eyebrow">Ph.D. Physics · IIT (ISM) Dhanbad</p>
+      <h1 class="hero__title">Dr. Deenbandhu<br>Sharma</h1>
+      <p class="hero__role">Assistant Professor of Physics, Invertis University — working on halide
+      perovskite and kesterite absorber materials for solar cells, LEDs, and
+      optoelectronic devices.</p>
+      <div class="hero__cta">
+        <a href="#publications" class="btn btn--primary">Read the publications</a>
+        <a href="mailto:dbsharmaphysics@gmail.com" class="btn btn--ghost">Get in touch</a>
+      </div>
+    </div>
+
+    <div class="hero__lab">
+      <p class="lab__label">Tune the halide, shift the bandgap</p>
+      <div class="lab__swatch" id="labSwatch">
+        <div class="lab__glow" id="labGlow"></div>
+        <div class="lab__readout">
+          <span class="lab__formula" id="labFormula">CsPb(Cl<sub>1.0</sub>Br<sub>0.0</sub>)<sub>3</sub></span>
+          <span class="lab__value"><span id="labEv">2.95</span> eV bandgap · <span id="labNm">~420</span> nm emission</span>
+        </div>
+      </div>
+      <input type="range" min="0" max="100" value="0" class="lab__slider" id="labSlider" aria-label="Halide composition from chloride to bromide">
+      <div class="lab__ticks">
+        <span>CsPbCl₃ <em>(violet, wide gap)</em></span>
+        <span>CsPbBr₃ <em>(green, narrow gap)</em></span>
+      </div>
+      <p class="lab__caption">Modelled on the Sn²⁺-doped CsPb(Cl,Br)₃ systems studied in Sharma &amp; Sharma, <em>Optical Materials</em> (2024) and <em>J. Phys.: Condens. Matter</em> (2025) — anion substitution contracts the lattice and widens the bandgap toward the chloride end.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section section--paper" id="about">
+  <div class="section__inner">
+    <p class="section__eyebrow">About</p>
+    <div class="about__grid">
+      <p class="about__lede">Deenbandhu Sharma is a materials physicist working at the intersection of
+      crystal chemistry and device physics — synthesising doped halide perovskites and
+      lead-free kesterite absorbers, then using numerical device simulation to translate
+      what happens in the crystal lattice into solar-cell performance.</p>
+      <div class="about__facts">
+        <div class="fact">
+          <span class="fact__k">Based in</span>
+          <span class="fact__v">Bareilly, Uttar Pradesh, India</span>
+        </div>
+        <div class="fact">
+          <span class="fact__k">Languages</span>
+          <span class="fact__v">English, Hindi</span>
+        </div>
+        <div class="fact">
+          <span class="fact__k">Qualifying exams</span>
+          <span class="fact__v">R-SET 2023 · GATE 2021 · IIT JAM 2018 · CUCET 2018</span>
+        </div>
+      </div>
+    </div>
+
+    <ol class="timeline">
+      <li class="timeline__item">
+        <span class="timeline__date">2021 – 2026</span>
+        <div>
+          <h3>Ph.D., Physics — Indian Institute of Technology (ISM), Dhanbad</h3>
+          <p>Thesis: <em>Synthesis and characterization of materials for absorber layer in solar cell application.</em> Advisor: Prof. Shailendra Kumar Sharma.</p>
+        </div>
+      </li>
+      <li class="timeline__item">
+        <span class="timeline__date">2018 – 2020</span>
+        <div>
+          <h3>M.Sc. Physics — Indian Institute of Technology, Mandi</h3>
+          <p>Project: X-ray absorption study of MnO₂ material. Advisor: Prof. Bindu Radhamany.</p>
+        </div>
+      </li>
+      <li class="timeline__item">
+        <span class="timeline__date">2013 – 2016</span>
+        <div>
+          <h3>B.Sc. Physics, Chemistry &amp; Mathematics</h3>
+          <p>Govt. Lohia College, Churu — Maharaja Ganga Singh University, Bikaner, India.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- RESEARCH INTERESTS -->
+<section class="section section--ink" id="research">
+  <div class="section__inner">
+    <p class="section__eyebrow section__eyebrow--light">Research interests</p>
+    <div class="interests">
+      <div class="interest">
+        <span class="interest__peak" aria-hidden="true"></span>
+        <h3>Halide perovskites</h3>
+        <p>For photovoltaic, LED, and optoelectronic applications — from synthesis through to device behaviour.</p>
+      </div>
+      <div class="interest">
+        <span class="interest__peak" aria-hidden="true"></span>
+        <h3>Lead-free kesterites</h3>
+        <p>Kesterite absorber development aimed at lead-free solar cell architectures.</p>
+      </div>
+      <div class="interest">
+        <span class="interest__peak" aria-hidden="true"></span>
+        <h3>Doping strategies</h3>
+        <p>B-site and anion doping to enhance charge transport and photoluminescence efficiency.</p>
+      </div>
+      <div class="interest">
+        <span class="interest__peak" aria-hidden="true"></span>
+        <h3>Thin-film synthesis</h3>
+        <p>Device-level material optimisation across hydrothermal, solvothermal, and solid-state routes.</p>
+      </div>
+      <div class="interest">
+        <span class="interest__peak" aria-hidden="true"></span>
+        <h3>Device simulation</h3>
+        <p>Numerical modelling of photovoltaic devices, linking experimental parameters to predicted performance.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERTISE -->
+<section class="section section--paper" id="expertise">
+  <div class="section__inner">
+    <p class="section__eyebrow">Technical expertise</p>
+    <div class="panel-grid">
+      <div class="panel">
+        <h3>Synthesis</h3>
+        <ul class="chips">
+          <li>Hydrothermal</li><li>Solvothermal</li><li>Solid-state reaction</li>
+          <li>Drop cast</li><li>Combustion</li><li>One-pot synthesis</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>Characterisation</h3>
+        <ul class="chips">
+          <li>XRD</li><li>Raman</li><li>TEM</li><li>FESEM</li><li>EDS</li>
+          <li>UV-Vis / DRS</li><li>Photoluminescence</li><li>Hall effect</li>
+          <li>I–V measurement</li><li>TGA</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>Software &amp; simulation</h3>
+        <ul class="chips">
+          <li>SCAPS-1D</li><li>VESTA</li><li>ATHENA</li><li>ImageJ</li>
+          <li>High Score Plus</li><li>MS Office</li><li>Origin</li>
+        </ul>
+      </div>
+    </div>
+    <p class="panel-note">Independent operation of the Micro Raman Spectrometer; sets up and runs
+    B.Tech. Engineering Physics and M.Sc. Physics laboratory sessions.</p>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="section section--paper section--alt" id="experience">
+  <div class="section__inner">
+    <p class="section__eyebrow">Teaching &amp; experience</p>
+    <div class="experience">
+      <div class="exp-card">
+        <span class="exp-card__tag">Current</span>
+        <h3>Assistant Professor, Physics</h3>
+        <p class="exp-card__place">Department of ASH, Invertis University, Bareilly, Uttar Pradesh</p>
+        <p>Teaches undergraduate and postgraduate physics, including B.Tech (CSE) students; conducts
+        laboratory sessions and contributes to departmental academic activities.</p>
+      </div>
+      <div class="exp-card">
+        <span class="exp-card__tag">2021 – 2026</span>
+        <h3>Doctoral Researcher &amp; Teaching Assistant</h3>
+        <p class="exp-card__place">IIT (ISM) Dhanbad</p>
+        <p>Conducted tutorials and laboratory sessions for postgraduate and B.Tech (Engineering
+        Physics) students, focused on core physics concepts, problem-solving, and experimental
+        technique.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PUBLICATIONS -->
+<section class="section section--ink" id="publications">
+  <div class="section__inner">
+    <p class="section__eyebrow section__eyebrow--light">Publications</p>
+
+    <ul class="pubs">
+      <li class="pub">
+        <div class="pub__meta"><span class="pub__year">2024</span><span class="pub__if">IF 4.2</span></div>
+        <h3><a href="https://doi.org/10.1016/j.optmat.2024.116250" target="_blank" rel="noopener">Optimizing the properties of CsPbCl₃ perovskites using a solvent-based synthesis approach</a></h3>
+        <p class="pub__authors">Deenbandhu Sharma, S. K. Sharma — <em>Optical Materials</em>, 157, 116250</p>
+      </li>
+      <li class="pub">
+        <div class="pub__meta"><span class="pub__year">2025</span><span class="pub__if">IF 2.6</span></div>
+        <h3><a href="https://doi.org/10.1088/1361-648X/ad98dc" target="_blank" rel="noopener">Influence of Sn²⁺ doping to improve the charge transport and light-emitting properties of CsPbCl₃ perovskites</a></h3>
+        <p class="pub__authors">Deenbandhu Sharma, S. K. Sharma — <em>Journal of Physics: Condensed Matter</em>, 37, 075704</p>
+      </li>
+      <li class="pub">
+        <div class="pub__meta"><span class="pub__year">2025</span><span class="pub__if">IF 2.8</span></div>
+        <h3><a href="https://doi.org/10.1007/s10854-025-15802-y" target="_blank" rel="noopener">Structural modulation via Sn²⁺ doping in CsPbBr₃ perovskites: from lattice contraction to octahedral tilting for tunable optoelectronics</a></h3>
+        <p class="pub__authors">Deenbandhu Sharma, S. K. Sharma — <em>Journal of Materials Science: Materials in Electronics</em>, 36, 1702</p>
+      </li>
+      <li class="pub">
+        <div class="pub__meta"><span class="pub__year">2025</span><span class="pub__if">IF 4.8</span></div>
+        <h3><a href="https://ieeexplore.ieee.org/document/11313764" target="_blank" rel="noopener">Synthesis of nano sensing film of stannic oxide and use of split IDT for SAW gas sensor for dichloromethane gas detection</a></h3>
+        <p class="pub__authors">Rupesh Kumar, Deenbandhu Sharma, Nirupama Mandal — <em>IEEE Sensors Journal</em></p>
+      </li>
+      <li class="pub">
+        <div class="pub__meta"><span class="pub__year">2025</span><span class="pub__if">IF 21.8</span></div>
+        <h3><a href="https://doi.org/10.1007/s42114-025-01611-8" target="_blank" rel="noopener">Strategic engineering of BiVO₄ photocatalysts for efficient solar-driven systems: advances, limitations, and future prospects</a></h3>
+        <p class="pub__authors">Monika Sindhu, Sakshi Sharma, Meenakshi Gusain, Radhamanohar Aepuru, Deenbandhu Sharma, Sandesh S. Chougule — <em>Advanced Composites and Hybrid Materials</em></p>
+      </li>
+      <li class="pub pub--pending">
+        <div class="pub__meta"><span class="pub__year">Communicated</span></div>
+        <h3>Device modelling and optimization of KSn(I₀.₅Br₀.₅)₃-based lead-free perovskite solar cells</h3>
+        <p class="pub__authors">Deenbandhu Sharma, S. K. Sharma — <em>Journal of Physics and Chemistry of Solids</em></p>
+      </li>
+      <li class="pub pub--pending">
+        <div class="pub__meta"><span class="pub__year">Communicated</span></div>
+        <h3>Device simulation of Sn²⁺ doped CsPbBr₃ perovskite based solar cell: a numerical simulation approach</h3>
+        <p class="pub__authors">Deenbandhu Sharma, S. K. Sharma — <em>Journal of Computational Science</em></p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- CONFERENCES & TRAINING -->
+<section class="section section--paper" id="conferences">
+  <div class="section__inner">
+    <p class="section__eyebrow">Conferences &amp; training</p>
+    <div class="two-col">
+      <div>
+        <h3 class="two-col__head">Conference presentations</h3>
+        <ul class="plain-list">
+          <li><strong>PVSEC 2025</strong>, Chulalongkorn University, Thailand — <em>Experimental insight-driven device simulation of Sn²⁺ doped CsPbBr₃ perovskite based solar cell</em></li>
+          <li><strong>PCCP Symposium 2025</strong>, IISc Bangalore — <em>Design and modeling of B-site doped halide perovskite solar cells using experimental parameters</em></li>
+          <li><strong>ICSEP 2025</strong>, KIIT, Odisha — <em>Device modeling and optimization of metal ion-doped halide perovskite-based photovoltaic cells using experimental inputs</em></li>
+          <li><strong>ICEMD 2024</strong>, MMV, Banaras Hindu University — <em>Structural, optical and electrical properties of inorganic halide perovskite: a solvent based approach</em></li>
+          <li><strong>ASTM 2024</strong>, IIT (ISM) Dhanbad — <em>Synthesis and characterization of Ca²⁺ doped CsPbCl₃ perovskite for optoelectronic devices</em></li>
+          <li><strong>RSC 2024</strong>, IIT (ISM) Dhanbad — <em>Synthesis and characterization of inorganic halide perovskites for optoelectronic applications</em></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="two-col__head">Professional training</h3>
+        <ul class="plain-list">
+          <li><strong>Hands-on training on Raman spectroscopy</strong>, IIT (ISM) Dhanbad — July 4–6, 2025</li>
+          <li><strong>Advanced instrumentation training on high-value scientific equipment</strong>, IIT Kanpur — January 16–22, 2023</li>
+          <li><strong>High-end workshop on nanostructured devices</strong>, Birla Institute of Technology, Mesra — December 9–15, 2022</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<footer class="footer" id="contact">
+  <div class="section__inner footer__inner">
+    <div>
+      <p class="section__eyebrow section__eyebrow--light">Contact</p>
+      <h2 class="footer__title">Let's talk perovskites,<br>solar devices, or collaboration.</h2>
+    </div>
+    <div class="footer__details">
+      <a class="footer__link" href="mailto:dbsharmaphysics@gmail.com">dbsharmaphysics@gmail.com</a>
+      <a class="footer__link" href="tel:+919799740785">+91 97997 40785</a>
+      <p class="footer__place">Department of ASH, Invertis University, Bareilly, Uttar Pradesh, India</p>
+    </div>
+    <div class="footer__refs">
+      <p class="section__eyebrow section__eyebrow--light">References</p>
+      <p>Prof. Shailendra Kumar Sharma — Dept. of Physics, IIT (ISM) Dhanbad<br><a href="mailto:sksharma@iitism.ac.in">sksharma@iitism.ac.in</a></p>
+      <p>Prof. Kaushal Kumar — Dept. of Physics, IIT (ISM) Dhanbad<br><a href="mailto:kkumar@iitism.ac.in">kkumar@iitism.ac.in</a></p>
+    </div>
+  </div>
+  <p class="footer__bottom">© <span id="year"></span> Deenbandhu Sharma.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
